@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despliegue Git cPanel</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+    
+    <nav class="navbar">
+        <div class="logo">Git<span>Deploy</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#features">Características</a></li>
+        </ul>
+        <button class="btn-primary">Empezar</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">Versión 1.0.0</span>
+            <h1 class="fade-up">Despliega tu web <br>con <span class="text-gradient">Git en cPanel</span></h1>
+            <p class="fade-up delay-1">Este es un proyecto de ejemplo creado específicamente para ilustrar el proceso de clonación y despliegue continuo desde un repositorio Git hacia tu alojamiento de cPanel.</p>
+            <div class="cta-group fade-up delay-2">
+                <a href="#features" class="btn-primary flex-btn">
+                    Saber Más
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://github.com" target="_blank" class="btn-secondary">Repositorio</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glass-card mockup">
+                <div class="window-controls">
+                    <span class="dot close"></span>
+                    <span class="dot minimize"></span>
+                    <span class="dot maximize"></span>
+                </div>
+                <div class="code-block">
+                    <pre><code>$ git clone https://github.com/tu-usuario/repo.git
+$ cd repo
+$ echo "Proyecto listo para cPanel"
+$ # Tu web está en vivo!</code></pre>
+                </div>
+            </div>
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="section-title">
+            <h2>Tecnologías <span class="text-gradient">Soportadas</span></h2>
+            <p>Estructura perfecta para alojamientos compartidos con cPanel.</p>
+        </div>
+        <div class="cards-grid">
+            <div class="feature-card reveal">
+                <div class="icon html-icon">🌐</div>
+                <h3>HTML5 Semántico</h3>
+                <p>Estructura limpia, accesible y optimizada para buscadores, asegurando la mejor base para tu proyecto.</p>
+            </div>
+            <div class="feature-card reveal delay-1">
+                <div class="icon css-icon">💅</div>
+                <h3>CSS3 Moderno</h3>
+                <p>Estilos atractivos con variables, glassmorphism, flexbox y diseño 100% responsivo.</p>
+            </div>
+            <div class="feature-card reveal delay-2">
+                <div class="icon js-icon">⚡</div>
+                <h3>Vanilla JS</h3>
+                <p>Interactividad fluida, ligera y rápida, sin depender de frameworks pesados que ralenticen la carga.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 GitDeploy Example. Creado para la guía de cPanel.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
